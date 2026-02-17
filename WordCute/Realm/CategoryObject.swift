@@ -11,3 +11,5 @@ final class CategoryObject: Object, ObjectKeyIdentifiable {
     @Persisted(primaryKey: true) var name: String
     @Persisted var quotes = List<QuoteObject>()
 }
+
+
